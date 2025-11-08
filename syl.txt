@@ -24,3 +24,19 @@ discount
 bgcolor
 panelcolor
 text-color
+
+
+
+
+
+/ ->signup or /login
+/shop ->shop
+/users/cart ->cart
+/admin ->admin panel 
+/owner/admin ->show admin to create products
+
+
+
+u tube link:-
+
+https://youtu.be/5lWWOJBWeTA?list=PLbtI3_MArDOkXRLxdMt1NOMtCS-84ibHH&t=1830
